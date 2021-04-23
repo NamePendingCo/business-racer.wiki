@@ -67,8 +67,3 @@ Mechanics we want:
 * Level complete
     * Paycheck bonus represents the player grading system
     * Displays "how early" or "how late" the player was
-
-# Sprint 1
-
-1. Camera Angle - Research ideas for camera angle, comparing various games and coming back with ideas on the game
-2. 
