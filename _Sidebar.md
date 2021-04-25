@@ -1,4 +1,3 @@
-Home
-Design Requirements
-Design Documentation
-Design Documentation: Player Vehicle and NPC Vehicle Class Design Documentation
+* [Home](https://github.com/NamePendingCo/business-racer/wiki)
+* [Design Requirements](https://github.com/NamePendingCo/business-racer/wiki/Design-Requirements)
+* [Design Documentation](https://github.com/NamePendingCo/business-racer/wiki/Design-Requirements)
