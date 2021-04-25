@@ -1,0 +1,1 @@
+[Player Vehicle and NPC Vehicle Class Design Documentation](https://github.com/NamePendingCo/business-racer/wiki/Player-Vehicle-and-NPC-Vehicle-Class-Design-Documentation)
