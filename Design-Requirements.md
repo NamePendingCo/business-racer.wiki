@@ -1,4 +1,6 @@
+```
 Mechanics we want:
+```
 * traffic dodging
 * one plane of gameplay (for now)
     * ideally plan out design to leave door open for jumps
