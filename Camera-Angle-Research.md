@@ -1,9 +1,7 @@
-```
-This wiki article is the expository research documentation of different camera angles used for different racing and driving games, written by Ali Hassan.
-```
+`This wiki article is the expository research documentation of different camera angles used for different racing and driving games, written by Ali Hassan.`
 
 ## (First Person) Automatic Movement on Turns
-![(First Person) Automatic Turn](https://github.com/RydalisDarx/mass-image-repository/blob/main/FirstAutomaticTurn.gif?raw=true)
+![(First Person) Automatic Turn](https://github.com/RydalisDarx/mass-image-repository/blob/business-car-racer/FirstAutomaticTurn.gif?raw=true)
 
 ## (Third Person) Automatic Behind View
 ![(Third Person) Automatic Behind](https://github.com/RydalisDarx/mass-image-repository/blob/business-car-racer/ThirdAutomaticBehind.gif?raw=true)
