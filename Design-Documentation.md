@@ -1,2 +1,2 @@
-[Player Vehicle and NPC Vehicle Class Design Documentation](https://github.com/NamePendingCo/business-racer/wiki/Player-Vehicle-and-NPC-Vehicle-Class-Design-Documentation)
-[The Maps](https://github.com/NamePendingCo/business-racer/wiki/THE-MAPS)
+* [Player Vehicle and NPC Vehicle Class Design Documentation](https://github.com/NamePendingCo/business-racer/wiki/Player-Vehicle-and-NPC-Vehicle-Class-Design-Documentation)
+* [The Maps](https://github.com/NamePendingCo/business-racer/wiki/THE-MAPS)
