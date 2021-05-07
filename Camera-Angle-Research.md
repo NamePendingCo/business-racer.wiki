@@ -1,7 +1,7 @@
 `This wiki article is the expository research documentation of different camera angles used for different racing and driving games, written by Ali Hassan.`
 
 ## (First Person) Automatic Movement on Turns
-![(First Person) Automatic Turn](https://github.com/RydalisDarx/mass-image-repository/blob/business-car-racer/FirstAutomaticTurn.gif?raw=true)
+![(First Person) Automatic Turn](https://github.com/RydalisDarx/mass-image-repository/blob/main/FirstAutomaticTurn.gif?raw=true)
 
 |Camera Moves with Object|Limited Field of View (Front)|
 |:---:|:---:|
@@ -10,7 +10,7 @@
 |Relies heavily on controls and physics to shine| Cluttering the UI would make playing the game much harder| 
 
 ## (Third Person) Automatic Behind View
-![(Third Person) Automatic Behind](https://github.com/RydalisDarx/mass-image-repository/blob/business-car-racer/ThirdAutomaticBehind.gif?raw=true)
+![(Third Person) Automatic Behind](https://github.com/RydalisDarx/mass-image-repository/blob/main/ThirdAutomaticBehind.gif?raw=true)
 
 |Camera Moves Behind Object| Limited Field of View (Front and Sides)|
 |:---:|:---:|
@@ -19,7 +19,7 @@
 |Small obstacles can hinder sight in specific scanarios|Allows for space for UI without significantly hindering sight|
 
 ## (Third Person) Automatic Periodic View Change
-![(Third Person) Automatic Periodic View Change](https://github.com/RydalisDarx/mass-image-repository/blob/business-car-racer/ThirdAutomaticPeriodic.gif?raw=true)
+![(Third Person) Automatic Periodic View Change](https://github.com/RydalisDarx/mass-image-repository/blob/main/ThirdAutomaticPeriodic.gif?raw=true)
 
 |Camera Angle Changes Periodically| Uncontrollable Fields of View|
 |:---:|:---:|
@@ -29,7 +29,7 @@
 |Possibility of many camera angles being detremental|Possibility of UI being in the way|
 
 ## (Third Person) Automatic Side View
-![ThirdAutomaticSide](https://github.com/RydalisDarx/mass-image-repository/blob/business-car-racer/ThirdAutomaticSide.gif?raw=true)
+![ThirdAutomaticSide](https://github.com/RydalisDarx/mass-image-repository/blob/main/ThirdAutomaticSide.gif?raw=true)
 
 |Camera Moves With Sides of Object | Limited Field of View (Right or Left)|
 |:---:|:---:|
@@ -39,7 +39,7 @@
 ||Possibility of UI being in the way|
 
 ## (Third Person) Automatic Stanced View
-![ThirdAutomaticStance](https://github.com/RydalisDarx/mass-image-repository/blob/business-car-racer/ThirdAutomaticStanced.gif?raw=true)
+![ThirdAutomaticStance](https://github.com/RydalisDarx/mass-image-repository/blob/main/ThirdAutomaticStanced.gif?raw=true)
 
 |Camera Moves Behind Object From Top View| Limited Field of View (Surroundings)|
 |:---:|:---:|
@@ -49,7 +49,7 @@
 ||Allows for space for UI without significantly hindering sight|
 
 ## (Third Person) Automatic Top View
-![AutomaticTop](https://github.com/RydalisDarx/mass-image-repository/blob/business-car-racer/ThirdAutomaticTop.gif?raw=true)
+![AutomaticTop](https://github.com/RydalisDarx/mass-image-repository/blob/main/ThirdAutomaticTop.gif?raw=true)
 
 |Camera is Mostly Centred onto the Object| Limited Field of View (Surroundings)|
 |:---:|:---:|
@@ -59,7 +59,7 @@
 ||Allows for space for UI without significantly hindering sight|
 
 ## (Third Person) Controlled Freeform
-![ControlledFreeform](https://github.com/RydalisDarx/mass-image-repository/blob/business-car-racer/ThirdControlledSeperate.gif?raw=true)
+![ControlledFreeform](https://github.com/RydalisDarx/mass-image-repository/blob/main/ThirdControlledSeperate.gif?raw=true)
 
 |Camera is Controlled by the Player| Universal Field of View|
 |:---:|:---:|
@@ -70,7 +70,7 @@
 
 
 ## (Third Person) Still Point View Changes
-![StillPoint](https://github.com/RydalisDarx/mass-image-repository/blob/business-car-racer/ThirdStillPoint.gif?raw=true)
+![StillPoint](https://github.com/RydalisDarx/mass-image-repository/blob/main/ThirdStillPoint.gif?raw=true)
 
 |Camera Changes Based on Location| Limited Field of View (Controlled by Developers)|
 |:---:|:---:|
