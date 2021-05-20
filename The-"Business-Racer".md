@@ -5,14 +5,15 @@ This is a wiki that will describe the main character, the "Business Racer".
     * Starting in the workforce as a college graduate is difficult, and X is usually late to get up
     * Met Girlfriend at a Con.
     * Girlfriend does job at place.
-    * 
+    * Liked K1 speed (or similar but fictional thing) as a kid.
 * Character Traits:
-   * Not Driving
+   * When Not Driving: 
        * Mild Mannered
        * Chill
        * Polite
-       * Professional.
-   * Driving
+       * Professional
+       * Always Busy
+   * Driving: 
        * Chronic Road Rage, and lead foot.
        * Sarcastic in thoughts.
 * Possible Living Situations:
