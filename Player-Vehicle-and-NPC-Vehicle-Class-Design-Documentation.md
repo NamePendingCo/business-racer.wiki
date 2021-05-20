@@ -42,7 +42,7 @@ Methods:
 * void turnDrift()
     * moves car forward and drift turns
 
-### NPCVehicleEntity
+### NPCVehicleEntity extends VehicleEntity
 
 Something something we'll define the intersections and streets as nodes and weighted paths and then use dijkstra's algorithm to make an easy way for the vehicles to try and navigate the city.
 
