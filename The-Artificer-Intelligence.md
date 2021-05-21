@@ -1,6 +1,0 @@
-# Macro
-
-## A* Algorithm
-
-# Micro
-
