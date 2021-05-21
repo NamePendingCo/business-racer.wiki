@@ -32,5 +32,31 @@ General List of Story Hooks
 
 * Your city invested more in public transit (introducing the dreaded Bus system)
 
+* You’re already late to your new job as a knife scheme sales accountant. Make sure you’re on time to make a good impression!
+
+* The con is in town, and its the one you and your girlfriend met at! Unfortunately you also need to work. 
+
+* You and the crew need to get to graduation. Don’t crash on the way
+
+* Its bring your video games to work day, but you stayed up all night playing video games
+
+* You have to get to the recycling plant to start your next job, but the last guy sucked at it and there are piles of recycling in the 
+  streets!
+
+* You move to an outer city apartment (new location)
+
+* Your boss told you to collect recycling so they can stay in business but you didn’t do it last night (collect recycling as you drive)
+
+* You have to race the principle of the school you work at to your job in order to prepare for an important finances meeting 
+
+* You actually woke up on time… if it weren’t daylight savings!
+
+* You have to get to your new customer complaint hotline job, but the work center is by the train tracks
+
+* Your patty princess job is at night (night driving?)
+
+
+
+
 
 
